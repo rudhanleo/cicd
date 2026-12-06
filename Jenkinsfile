@@ -23,7 +23,7 @@ pipeline {
         }
         stage('Health check') {
             steps {
-                sh 'sleep 5; curl -f http://localhost:80'
+                sh 'sleep 4; curl -f http://localhost:80'
             }
         }
     }
